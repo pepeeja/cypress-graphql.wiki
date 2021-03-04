@@ -6,7 +6,6 @@ Install Cypress-GraphQL, to start mocking your GraphQL requests in tests.
 To install and save in your `package.json` dependencies, run:
 
 ```shell
-// with npm
 npm install @pepeeja/cypress-graphql -D
 ```
 
