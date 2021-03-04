@@ -1,1 +1,0 @@
-cy.graphqlConfig command
