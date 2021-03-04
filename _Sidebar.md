@@ -7,5 +7,5 @@
 **Commands**
 
 * graphqlContext
-* graphqlConfig
+* [graphqlConfig](https://github.com/pepeeja/cypress-graphql/wiki/graphqlConfig)
 * graphqlMock
