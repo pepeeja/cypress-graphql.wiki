@@ -1,1 +1,1 @@
-# graphqlConfig command
+# graphqlConfig
