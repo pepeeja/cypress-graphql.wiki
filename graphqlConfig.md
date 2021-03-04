@@ -1,1 +1,1 @@
-# graphqlConfig
+Command to setup global configuration for each test case.
