@@ -1,5 +1,5 @@
 
 Getting Started
 
-* Installation
+* [Installation](https://github.com/pepeeja/cypress-graphql/wiki/Installation)
 * Usage
