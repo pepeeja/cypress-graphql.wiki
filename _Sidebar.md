@@ -6,6 +6,6 @@
 
 **Commands**
 
-* cy.graphqlContext
-* cy.graphqlConfig
-* cy.graphqlMock
+* graphqlContext
+* graphqlConfig
+* graphqlMock
