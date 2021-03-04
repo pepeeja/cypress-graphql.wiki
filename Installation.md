@@ -1,4 +1,3 @@
-# Installation
 Install Cypress-GraphQL, to start mocking your GraphQL requests in tests.
 
 ## NPM
