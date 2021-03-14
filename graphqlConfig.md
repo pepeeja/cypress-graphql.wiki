@@ -25,6 +25,8 @@ The GraphQL specification created with client tools.
 
 * **options** `MockOptions`
 
+  Inherits `cy.intercept` arguments https://docs.cypress.io/api/commands/intercept.html#Arguments
+
   * **delay** `number`
 
     Delay in `ms` which will be applied for each request.
